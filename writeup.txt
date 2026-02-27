@@ -1,0 +1,54 @@
+1. Name and Course ID
+   Name: Ibrahim Balde & Seth Lynch
+   Course ID: CS4318
+
+
+2. Contributions
+   collaborated on all parts of the program
+
+3. Testing Examples
+
+   Example 1: Testing Integer Constants and Leading Zeros
+   Input:
+   123
+   0456
+   789
+   
+   Expected Output:
+   <INTEGER, 123> : (1:1)
+   <ERROR, Illegal token> : (2:1)
+   <INTEGER, 789> : (3:1)
+   
+   This test verifies that:
+   - Valid integers (starting with 1-9) are recognized correctly
+   - Integers with leading zeros are detected as errors
+   - The scanner continues processing after an error
+
+   Example 2: Testing String Escape Sequences and Multi-line Strings
+   Input:
+   "Valid string with \n newline"
+   "String that spans
+   multiple lines"
+   "String with \x invalid escape"
+   
+   Expected Output:
+   <STRING, "Valid string with 
+    newline"> : (1:1)
+   <ERROR, String spans multiple lines> : (2:1)
+   <ERROR, Unrecognized escape character in String> : (4:15)
+   
+   This test verifies that:
+   - Valid escape sequences (\n, \t, \", \\) are processed correctly
+   - Strings spanning multiple lines are detected as errors
+   - Invalid escape sequences are detected and reported at the correct column
+   - Error messages include correct line and column numbers
+
+4. Extra Grading Instructions
+   The project uses the provided Makefile. To compile:
+   make clean
+   make
+   
+   To run the scanner:
+   ./obj/scanner [input_file]
+   
+   If no input file is provided, the scanner reads from stdin.

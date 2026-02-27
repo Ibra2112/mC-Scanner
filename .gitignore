@@ -1,0 +1,11 @@
+# Build output
+obj/
+*.o
+*.a
+*.out
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
